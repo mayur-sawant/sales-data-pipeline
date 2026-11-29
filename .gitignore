@@ -9,6 +9,9 @@ venv/
 # Environment
 .env
 
+# Personal notes
+HOW_TO_RUN.txt
+
 # Generated data (sample raw data is reproducible: python scripts/generate_sample_data.py)
 data/processed/*
 data/reports/*
@@ -31,3 +34,4 @@ logs/*
 .idea/
 .DS_Store
 Thumbs.db
+/docs/
